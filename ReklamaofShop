@@ -1,0 +1,46 @@
+<html>
+    <title>Все нужные товары!</title>
+    <body>
+        <header style="background-color:AliceBlue">
+           <p style="font-family:cursive"><img src="https://i.pinimg.com/736x/c5/56/dc/c556dc8c7bad02e56813b3b3da98846d.jpg" width="50px">Апельсин</p>
+           <a style="color:GhostWhite;border:2px solid Maroon;background-color:Maroon;text-decoration:none;border-radius:10px;padding:5px"href="https://ru.wikipedia.org/wiki/Апельсин"> Про наш магазин</a>
+           <a style="color:GhostWhite;border:2px solid Maroon;background-color:Maroon;text-decoration:none;border-radius:10px;padding:5px"href=""> Ближайшие пункты выдачи</a>
+           <a style="color:GhostWhite;border:2px solid Maroon;background-color:Maroon;text-decoration:none;border-radius:10px;padding:5px"href="">Продукция "Апельсин"</a>
+           <a style="color:GhostWhite;border:2px solid Maroon;background-color:Maroon;text-decoration:none;border-radius:10px;padding:5px"href="">Контакты</a>
+        </header>
+        <main>
+             <h1 style="font-family:sans-serif;text-align:center">Все товары, которые вам нужны!</h1>
+            <h2 style=" border:3px solid DarkSalmon;border-radius:10px;text-align:center;background-color:DarkSalmon">Что можно приобрести у нас в магазине?</h2>
+            
+            <p style="font-family:calibri">В нашем интернет-магазине "Апельсин" вы можете приобрести все товары, которые используются в быту или на работе. У нас есть:вещи, канцелярские предметы, палатки и вещи для похода, книги, интересные игрушки и настольные игры! Все это вы можете приобрести одним кликом мыши!</p>
+            <p><img src="https://i.pinimg.com/736x/d1/44/bb/d144bbe7ba26afd8ded693444aac89f3.jpg" width="350px">
+            <img src="https://cdn.culture.ru/images/b4781d21-3a4e-5758-af93-f08ad2288c3d" width="398px"></p>
+            <p style="font-family:cursive;text-decoration:underline solid red">Когда открыт пункт выдачи:</p>
+            <table style="border:1px solid black">
+                <tr>
+                    <td style="border:1px solid black">Понедельник</td>
+                    <td style="border:1px solid black">Вторник</td>
+                    <td style="border:1px solid black">Среда</td>
+                    <td style="border:1px solid black">Четверг</td>
+                    <td style="border:1px solid black">Пятница</td>
+                    <td style="border:1px solid black">Суббота</td>
+                    <td style="border:1px solid black">Воскресенье</td>
+                </tr>
+                <tr>
+                    <td style="border:1px solid black">9:00-21:00</td>
+                    <td style="border:1px solid black">9:00-21:00</td>
+                    <td style="border:1px solid black">9:00-20:00</td>
+                    <td style="border:1px solid black">9:00-21:00</td>
+                    <td style="border:1px solid black">10:00-19:00</td>
+                    <td style="border:1px solid black">10:00-19:00</td>
+                    <td style="border:1px solid black">Выходной</td>
+                </tr>
+            </table>
+         </main>
+        <footer style="background-color:DarkGreen;color:PaleGreen">
+      <p>Телефон:+6577-00</p>
+      <p>Адрес: г.Москва ул. Ростовская д.3</p>
+      <p>Почта: apelsin13@gmail.com</p>
+        </footer>
+    </body>
+</html>
